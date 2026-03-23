@@ -3,8 +3,8 @@ import mapboxgl from "mapbox-gl";
 import MapboxGeocoder from "@mapbox/mapbox-gl-geocoder";
 import "@mapbox/mapbox-gl-geocoder/dist/mapbox-gl-geocoder.css";
 
-// Set your Mapbox access token
-mapboxgl.accessToken = 'pk.eyJ1IjoibmlzaGl0aDI1NiIsImEiOiJjbW4yemR1eW4xMXZpMnJzMjc3MjliNGMxIn0.SGuh-GRr9JtiHm7G-m1DnQ';
+// Set your Mapbox access token from environment variable
+mapboxgl.accessToken = process.env.VITE_MAPBOX_ACCESS_TOKEN || 'pk.eyJ1IjoibmlzaGl0aDI1NiIsImEiOiJjbW4yemR1eW4xMXZpMnJzMjc3MjliNGMxIn0.SGuh-GRr9JtiHm7G-m1DnQ';
 
 const MapboxMapView = ({ signals, onSignalClick }) => {
   const mapContainerRef = useRef(null);
