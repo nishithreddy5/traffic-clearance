@@ -1,0 +1,7 @@
+com\smarttraffic\model\TrafficSignal.class
+com\smarttraffic\repository\TrafficSignalRepository.class
+com\smarttraffic\controller\AmbulanceController.class
+com\smarttraffic\controller\TrafficSignalController.class
+com\smarttraffic\service\TrafficSignalService.class
+com\smarttraffic\SmartTrafficApplication.class
+com\smarttraffic\config\CorsConfig.class
