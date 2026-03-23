@@ -5,12 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "start": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@react-google-maps/api": "^2.20.8",
     "@mapbox/mapbox-gl-geocoder": "^5.0.1",
     "axios": "^1.13.6",
     "mapbox-gl": "^3.20.0",
