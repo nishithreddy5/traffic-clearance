@@ -4,7 +4,7 @@ import MapboxGeocoder from "@mapbox/mapbox-gl-geocoder";
 import "@mapbox/mapbox-gl-geocoder/dist/mapbox-gl-geocoder.css";
 
 // Set your Mapbox access token from environment variable
-mapboxgl.accessToken = process.env.VITE_MAPBOX_ACCESS_TOKEN || 'pk.eyJ1IjoibmlzaGl0aDI1NiIsImEiOiJjbW4yemR1eW4xMXZpMnJzMjc3MjliNGMxIn0.SGuh-GRr9JtiHm7G-m1DnQ';
+mapboxgl.accessToken = process.env.VITE_MAPBOX_ACCESS_TOKEN;
 
 const MapboxMapView = ({ signals, onSignalClick }) => {
   const mapContainerRef = useRef(null);
